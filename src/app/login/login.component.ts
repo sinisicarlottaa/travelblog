@@ -16,6 +16,8 @@ import { AuthService } from '../shared/auth.service';
   templateUrl: './login.component.html',
   styleUrl: './login.component.scss',
 })
+
+
 export class LoginComponent {
   loginForm = new FormGroup({
     email: new FormControl('', { nonNullable: true, validators: [Validators.required] }),
